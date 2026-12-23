@@ -63,11 +63,11 @@ Try [ProbeIQ live](https://frontend-swart-nu-76.vercel.app). More projects:
   <br/>
 
   - [Automated Detection and Prioritization of Civic Infrastructure Complaints Using a Cascaded YOLOv8–LLM Pipeline with Geospatial Priority Scoring on Serverless AWS](https://doi.org/10.46610/JOCSES.2026.v12i03.002) — Journal of Computer Science Engineering and Software Testing, 2026
-  - [Ensemble Machine Learning for Semantic Query Threat Detection in GraphQL APIs](https://doi.org/10.1049/icp.2026.3968) — ICRACS-2026, 2026
+  - [Ensemble Machine Learning for Semantic Query Threat Detection in GraphQL APIs](https://doi.org/10.1049/icp.2026.3968) — ICRACS-2026
   - [NASA Missions Dashboard: A Real-Time Space Analytics and Visualization System Using Streamlit and NASA APIs](https://doi.org/10.46610/JOCSES.2026.v12i01.003) — Journal of Computer Science Engineering and Software Testing, 2026
-  - [Real-Time Hybrid AI Framework for Anomaly Detection in GraphQL APIs under Nested-Query Attacks](https://doi.org/10.1201/9781003648987-10) — ICNGCIS 2025, 2025
-  - [MediSense: AI-Based Dual Summarization of Clinical Reports for Healthcare Professionals and Patients](https://doi.org/10.1109/idicaihei65991.2025.11377680) — IEEE IDICAIHEI 2025, 2025
-  - [Smart Post-Surgical Recovery Monitoring Using Wearable Data and Mobile-Based Reporting](https://doi.org/10.1109/idicaihei65991.2025.11378934) — IEEE IDICAIHEI 2025, 2025
+  - [Real-Time Hybrid AI Framework for Anomaly Detection in GraphQL APIs under Nested-Query Attacks](https://doi.org/10.1201/9781003648987-10) — ICNGCIS 2025
+  - [MediSense: AI-Based Dual Summarization of Clinical Reports for Healthcare Professionals and Patients](https://doi.org/10.1109/idicaihei65991.2025.11377680) — IEEE IDICAIHEI 2025
+  - [Smart Post-Surgical Recovery Monitoring Using Wearable Data and Mobile-Based Reporting](https://doi.org/10.1109/idicaihei65991.2025.11378934) — IEEE IDICAIHEI 2025
   - A Crop Disease Detection and Remedy Suggestion System Using Image Processing — patent application No. 2025/10604
 </details>
 
