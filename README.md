@@ -51,103 +51,12 @@ My engineering work is centered on **AI/ML and Systems Engineering** — buildin
   <a href="https://github.com/Siddesh-bype/call-shield"><img src="./assets/card-call-shield.webp" width="49%" alt="Call-Shield. Listens to a call while it happens and warns you when the voice is cloned or the caller is pushing you to pay. Team project." /></a>
 </p>
 
-**Open any project for the details:**
+Try [ProbeIQ live](https://frontend-swart-nu-76.vercel.app). More projects:
 
-<details open>
-  <summary><strong>🛡️ LLM Prompt Injection Firewall</strong> · <code>group-k11</code> · <em>ML Pipeline &amp; Defense Lead</em></summary>
-  <br/>
-
-  Enterprise-grade middleware defense proxy that protects LLM applications from adversarial prompt injections, multi-turn jailbreaks, and indirect prompt poisoning. Combines a weighted score `[SVM + MiniLM Transformer + Heuristic Rules + Encoding Anomaly]`, session escalation tracking with an in-memory ring buffer, and automatic fallback from OpenRouter to local Ollama.
-
-  - **Role:** ML Pipeline & Model Training Lead (`group-k11` SE Project @ VIT Pune).
-  - **Impact:** 97.4% accuracy for the TF-IDF + SVM layer and 95.9% for the MiniLM layer, with a live threat dashboard.
-  - **Stack:** Python · FastAPI · Scikit-Learn · Sentence-Transformers · Next.js 14 · SQLite · OpenRouter / Ollama
-  - **Repo:** [group-k11/LLM-Firewall-Prompt-Injection-Detection-System](https://github.com/group-k11/LLM-Firewall-Prompt-Injection-Detection-System)
-</details>
-
-<details>
-  <summary><strong>🤖 A.I.R.S — Intelligent Intrusion Response System</strong> · <code>group-k11</code> · <em>Autonomous NIDS</em></summary>
-  <br/>
-
-  Autonomous Network Intrusion Detection platform combining classical machine learning with LLM-assisted forensic triage. Ingests packet telemetry, detects malicious flows using Random Forest and Isolation Forest trained on the **CICIDS2017** dataset, generates per-prediction feature explainability via **SHAP TreeExplainer**, maps threats to **MITRE ATT&CK** techniques, and streams natural-language incident reports with recommended SOC actions.
-
-  - **Role:** Core Collaborator @ `group-k11` (Detection Engine & Threat Explainability).
-  - **Impact:** Automated threat triage and explainable anomaly alerts reducing alert fatigue for security operations.
-  - **Stack:** Python · Flask · Scikit-Learn · SHAP · Anthropic Claude API · React + Vite · Recharts · CICIDS2017
-  - **Repo:** [group-k11/EDI_SY](https://github.com/group-k11/EDI_SY)
-</details>
-
-<details>
-  <summary><strong>☀️ SolarSense AR Platform</strong> · <code>Personal</code> · <em>Spatial Computing &amp; On-Device AI</em></summary>
-  <br/>
-
-  100% on-device spatial computing tool built with Flutter 3 and native Kotlin OpenGL ES 2.0 (`ARRenderer`). Maps rooftop dimensions in real time with ARCore plane and depth detection, routes solar arrays around rooftop obstacles using on-device **YOLOv8n TFLite**, computes real-time solar irradiance via PVGIS, applies PM Surya Ghar subsidies, and exports an audit-ready 16-page PDF report without sending photos or metrics off-device.
-
-  - **Role:** Solo Creator & Systems Developer.
-  - **Impact:** Instant augmented reality rooftop solar feasibility assessment. 🏆 **1st place, IdeaStorm Arena 2026.**
-  - **Stack:** Flutter · Dart · Kotlin (ARRenderer) · YOLOv8n TFLite · Google ARCore · PVGIS · OpenGL ES
-  - **Repo:** [Siddesh-bype/SolarSense_AR](https://github.com/Siddesh-bype/SolarSense_AR)
-</details>
-
-<details>
-  <summary><strong>⚙️ HydroX — Smart Pump Health Digital Twin</strong> · <code>Hackathon</code> · <em>Predictive Telemetry &amp; RUL</em></summary>
-  <br/>
-
-  Industrial IoT digital twin evaluating real-time vibrational, pressure, and thermal sensor streams. Extracts an 84-dimensional feature vector combining time-domain and FFT spectral descriptors, feeding an ensemble of Isolation Forest (unsupervised anomaly detection), a 5-class Random Forest (cavitation, bearing fault, dry run, misalignment, normal), and an LSTM Remaining Useful Life (RUL) predictor.
-
-  - **Role:** ML Pipeline & Telemetry Engineer.
-  - **Impact:** Early detection of impulsive degradation and mechanical drift with live WebSocket streaming. 🏆 **1st place, TESSERACT'26, built in 24 hours.**
-  - **Stack:** Python · FastAPI · Scikit-Learn · PyTorch / LSTM · WebSockets · FFT Signal Analysis
-  - **Repo:** [Siddesh-bype/HydroX-TESSERACT-26](https://github.com/Siddesh-bype/HydroX-TESSERACT-26)
-</details>
-
-<details>
-  <summary><strong>🎯 ProbeIQ — Adaptive Technical Interviews</strong> · <code>Personal</code> · <em>Live Product</em></summary>
-  <br/>
-
-  Interviews candidates about work they have really done. It grounds its questions in the candidate's own projects, adapts as they answer, and gives the recruiter a report backed by evidence.
-
-  - **Role:** Solo Creator.
-  - **Impact:** Live and open to try.
-  - **Stack:** Python · FastAPI · Next.js · OpenRouter
-  - **Live:** [Try ProbeIQ](https://frontend-swart-nu-76.vercel.app) · **Repo:** [Siddesh-bype/ProbeIQ](https://github.com/Siddesh-bype/ProbeIQ)
-</details>
-
-<details>
-  <summary><strong>🗣️ LinguaSwitch — Hinglish Voice Benchmark</strong> · <code>Personal</code> · <em>Code-Switching Speech</em></summary>
-  <br/>
-
-  Compares two ways to speak Hinglish aloud: one voice that switches language naturally, against splitting the sentence and stitching two voices together. The measurements are logged in `RIME_EVIDENCE.md`.
-
-  - **Role:** Solo Creator.
-  - **Impact:** The single voice averaged 2,449 ms against 5,523 ms, about 2.3× faster.
-  - **Stack:** Python · FastAPI · Next.js · Rime · Groq · Docker
-  - **Repo:** [Siddesh-bype/LinguaSwitch](https://github.com/Siddesh-bype/LinguaSwitch)
-</details>
-
-<details>
-  <summary><strong>🔒 Secure Socket Chat Engine</strong> · <code>group-k11</code> · <em>C++ POSIX Sockets &amp; React</em></summary>
-  <br/>
-
-  Full-stack secure communication platform designed for Group K11's OOP project at VIT Pune. Features a custom multithreaded C++ socket server using POSIX sockets, dedicated connection handler classes, custom packet encryption, and password hashing, connected to a modern React frontend with Supabase authentication and WebSockets.
-
-  - **Role:** Systems & Socket Architecture Collaborator (`group-k11` @ VIT Pune).
-  - **Impact:** High-throughput encrypted byte streaming with zero third-party networking library dependencies.
-  - **Stack:** C++ · POSIX Sockets · TCP/IP · Multithreading · React · Supabase · WebSockets
-  - **Repo:** [Secure Chat App](https://github.com/Siddesh-bype/OOPs-Project-K11---Socket-based-Secure-Chat-App)
-</details>
-
-<details>
-  <summary><strong>📦 Project Archive</strong> · <em>Full-Stack, Agents &amp; Telemetry</em></summary>
-  <br/>
-
-  - **[SaaS Spend-Waste Agent](https://github.com/Siddesh-bype/SaaS-Spend-Waste-Agent)** — Agent that spots unused software seats, asks the owner and frees them up `(Python · Streamlit)`.
-  - **[TideTrace](https://github.com/Siddesh-bype/TideTrace)** — Finds oil spills in radar satellite images, models their drift and works out which ship did it `(Python · PyTorch · FastAPI · Next.js)`.
-  - **[SpendSmart](https://github.com/Siddesh-bype/SpendSmart)** — Offline expense tracker for Android with no accounts and no cloud `(Flutter · Dart)`.
-  - **[teachcast](https://github.com/Siddesh-bype/teachcast)** — AI teacher that plans a lesson and delivers it as a narrated video `(Python)`.
-  - **[Retail POS & Inventory Engine](https://github.com/group-k11/Mobile-app-development)** — Mobile inventory tracking with barcode scanning, expiry alerts, and offline sync `(Flutter · Dart · Firebase)`.
-  - **[Bias-Aware 360° Review Desk](https://github.com/Siddesh-bype/bias-aware-360-review-system)** — Collaborative fork: evidence-cited 360° review pipeline with bias checks `(Python · FastAPI · NLP)`.
-</details>
+- **[A.I.R.S](https://github.com/group-k11/EDI_SY)**: network intrusion detection that explains its alerts and maps them to MITRE ATT&CK
+- **[Secure Chat](https://github.com/Siddesh-bype/OOPs-Project-K11---Socket-based-Secure-Chat-App)**: a multithreaded C++ socket server with a React front end
+- **[TideTrace](https://github.com/Siddesh-bype/TideTrace)**: finds oil spills in radar satellite images and works out which ship did it
+- **Also:** [SaaS Spend-Waste Agent](https://github.com/Siddesh-bype/SaaS-Spend-Waste-Agent) · [SpendSmart](https://github.com/Siddesh-bype/SpendSmart) · [teachcast](https://github.com/Siddesh-bype/teachcast) · [Retail POS](https://github.com/group-k11/Mobile-app-development) · [360° Review Desk](https://github.com/Siddesh-bype/bias-aware-360-review-system)
 
 <details>
   <summary><strong>📄 Research</strong> · <em>6 papers &amp; 1 patent application</em></summary>
@@ -166,26 +75,51 @@ My engineering work is centered on **AI/ML and Systems Engineering** — buildin
 
 ## 🎯 &nbsp;Availability
 
-| | |
-|:---|:---|
-| **Target Roles** | AI/ML Engineer Intern · Machine Learning Research Intern · Systems / Backend Intern · AI Security Intern |
-| **Availability** | Summer 2027 Internships · Off-Cycle &amp; Part-Time Research Collaborations |
-| **Location** | Pune, India (IST / UTC+5:30) · Open to Remote, Hybrid, or On-site |
-| **Looking For** | Teams shipping production machine learning systems, deep learning pipelines, adversarial AI robustness, low-level network systems, or resilient backends |
-| **Not Looking For** | Unpaid marketing roles, generic form-builder tasks, or crypto speculation projects |
+- **Roles:** AI/ML, ML research, AI security, and systems or backend internships
+- **When:** Summer 2027, plus off-cycle and part-time research
+- **Where:** Pune, India (UTC+5:30) · remote, hybrid or on-site
 
 ---
 
 ## 🛠️ &nbsp;Tech Stack
 
-| | |
-|:---|:---|
-| **Languages** | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="32" height="32" alt="Python" title="Python"/>&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cplusplus/cplusplus-original.svg" width="32" height="32" alt="C++" title="C++"/>&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/c/c-original.svg" width="32" height="32" alt="C" title="C"/>&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" width="32" height="32" alt="JavaScript" title="JavaScript"/>&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" width="32" height="32" alt="TypeScript" title="TypeScript"/>&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/dart/dart-original.svg" width="32" height="32" alt="Dart" title="Dart"/>&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" width="32" height="32" alt="Java" title="Java"/>&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/kotlin/kotlin-original.svg" width="32" height="32" alt="Kotlin" title="Kotlin"/> |
-| **AI &amp; ML** | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pytorch/pytorch-original.svg" width="32" height="32" alt="PyTorch" title="PyTorch"/>&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/scikitlearn/scikitlearn-original.svg" width="32" height="32" alt="Scikit-Learn" title="Scikit-Learn"/>&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/opencv/opencv-original.svg" width="32" height="32" alt="OpenCV" title="OpenCV"/>&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/pandas/8FC7B5" width="32" height="32" alt="Pandas" title="Pandas"/>&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-original.svg" width="32" height="32" alt="NumPy" title="NumPy"/> |
-| **Web** | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/fastapi/fastapi-original.svg" width="32" height="32" alt="FastAPI" title="FastAPI"/>&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/flask/8FC7B5" width="32" height="32" alt="Flask" title="Flask"/>&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" width="32" height="32" alt="React" title="React"/>&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nextjs/nextjs-original.svg" width="32" height="32" alt="Next.js" title="Next.js"/>&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" width="32" height="32" alt="Node.js" title="Node.js"/>&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg" width="32" height="32" alt="Tailwind CSS" title="Tailwind CSS"/>&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" width="32" height="32" alt="HTML5" title="HTML5"/>&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" width="32" height="32" alt="CSS3" title="CSS3"/> |
-| **Mobile, Cloud &amp; Systems** | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/flutter/flutter-original.svg" width="32" height="32" alt="Flutter" title="Flutter"/>&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/firebase/firebase-original.svg" width="32" height="32" alt="Firebase" title="Firebase"/>&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" width="32" height="32" alt="Docker" title="Docker"/>&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" width="32" height="32" alt="Linux" title="Linux"/>&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" width="32" height="32" alt="Git" title="Git"/>&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/githubactions/githubactions-original.svg" width="32" height="32" alt="GitHub Actions" title="GitHub Actions"/> |
-| **Databases** | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/supabase/supabase-original.svg" width="32" height="32" alt="Supabase" title="Supabase"/>&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" width="32" height="32" alt="PostgreSQL" title="PostgreSQL"/>&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" width="32" height="32" alt="MySQL" title="MySQL"/>&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mongodb/mongodb-original.svg" width="32" height="32" alt="MongoDB" title="MongoDB"/>&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/sqlite/sqlite-original.svg" width="32" height="32" alt="SQLite" title="SQLite"/> |
-| **Tools** | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" width="32" height="32" alt="VS Code" title="VS Code"/>&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postman/postman-original.svg" width="32" height="32" alt="Postman" title="Postman"/>&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/androidstudio/androidstudio-original.svg" width="32" height="32" alt="Android Studio" title="Android Studio"/> |
+<p align="center">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="32" height="32" alt="Python" title="Python"/>&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cplusplus/cplusplus-original.svg" width="32" height="32" alt="C++" title="C++"/>&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/c/c-original.svg" width="32" height="32" alt="C" title="C"/>&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" width="32" height="32" alt="JavaScript" title="JavaScript"/>&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" width="32" height="32" alt="TypeScript" title="TypeScript"/>&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/dart/dart-original.svg" width="32" height="32" alt="Dart" title="Dart"/>&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" width="32" height="32" alt="Java" title="Java"/>&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/kotlin/kotlin-original.svg" width="32" height="32" alt="Kotlin" title="Kotlin"/>&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pytorch/pytorch-original.svg" width="32" height="32" alt="PyTorch" title="PyTorch"/>&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/scikitlearn/scikitlearn-original.svg" width="32" height="32" alt="Scikit-Learn" title="Scikit-Learn"/>&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/opencv/opencv-original.svg" width="32" height="32" alt="OpenCV" title="OpenCV"/>&nbsp;
+  <img src="https://cdn.simpleicons.org/pandas/8FC7B5" width="32" height="32" alt="Pandas" title="Pandas"/>&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-original.svg" width="32" height="32" alt="NumPy" title="NumPy"/>&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/fastapi/fastapi-original.svg" width="32" height="32" alt="FastAPI" title="FastAPI"/>&nbsp;
+  <img src="https://cdn.simpleicons.org/flask/8FC7B5" width="32" height="32" alt="Flask" title="Flask"/>&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" width="32" height="32" alt="React" title="React"/>&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nextjs/nextjs-original.svg" width="32" height="32" alt="Next.js" title="Next.js"/>&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" width="32" height="32" alt="Node.js" title="Node.js"/>&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg" width="32" height="32" alt="Tailwind CSS" title="Tailwind CSS"/>&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" width="32" height="32" alt="HTML5" title="HTML5"/>&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" width="32" height="32" alt="CSS3" title="CSS3"/>&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/flutter/flutter-original.svg" width="32" height="32" alt="Flutter" title="Flutter"/>&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/firebase/firebase-original.svg" width="32" height="32" alt="Firebase" title="Firebase"/>&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" width="32" height="32" alt="Docker" title="Docker"/>&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" width="32" height="32" alt="Linux" title="Linux"/>&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" width="32" height="32" alt="Git" title="Git"/>&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/githubactions/githubactions-original.svg" width="32" height="32" alt="GitHub Actions" title="GitHub Actions"/>&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/supabase/supabase-original.svg" width="32" height="32" alt="Supabase" title="Supabase"/>&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" width="32" height="32" alt="PostgreSQL" title="PostgreSQL"/>&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" width="32" height="32" alt="MySQL" title="MySQL"/>&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mongodb/mongodb-original.svg" width="32" height="32" alt="MongoDB" title="MongoDB"/>&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/sqlite/sqlite-original.svg" width="32" height="32" alt="SQLite" title="SQLite"/>&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" width="32" height="32" alt="VS Code" title="VS Code"/>&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postman/postman-original.svg" width="32" height="32" alt="Postman" title="Postman"/>&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/androidstudio/androidstudio-original.svg" width="32" height="32" alt="Android Studio" title="Android Studio"/>&nbsp;
+</p>
 
 ---
 
@@ -198,11 +132,8 @@ My engineering work is centered on **AI/ML and Systems Engineering** — buildin
 
 <br/><br/>
 
-<img src="https://streak-stats.demolab.com?user=Siddesh-bype&hide_border=true&background=0D1524&ring=7FF0E0&fire=E2702F&currStreakLabel=7FF0E0&sideLabels=8FC7B5&stroke=1D4650&currStreakNum=FFC46B&sideNums=8FC7B5&dates=8FC7B5" width="460" alt="GitHub Streak"/>
-
-<br/><br/>
-
-<img src="./assets/procoder.gif" width="320" alt="Animated GIF of a cartoon programmer coding at a glowing desk"/>
+<img src="https://streak-stats.demolab.com?user=Siddesh-bype&hide_border=true&background=0D1524&ring=7FF0E0&fire=E2702F&currStreakLabel=7FF0E0&sideLabels=8FC7B5&stroke=1D4650&currStreakNum=FFC46B&sideNums=8FC7B5&dates=8FC7B5" width="460" alt="GitHub Streak"/>&nbsp;&nbsp;
+<img src="./assets/procoder.gif" width="300" alt="Animated GIF of a cartoon programmer coding at a glowing desk"/>
 
 </div>
 
