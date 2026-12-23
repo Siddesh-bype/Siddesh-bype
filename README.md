@@ -15,6 +15,7 @@
 
 <!-- PRIMARY STATUS BADGES -->
 <a href="https://www.vit.edu/"><img src="https://img.shields.io/badge/VIT_Pune-Comp_Engg_%2728-1D4650?style=flat-square" alt="VIT Pune Computer Engineering"/></a>&nbsp;
+<a href="mailto:siddeshshirote30052006@gmail.com"><img src="https://img.shields.io/badge/Email-E2702F?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>&nbsp;
 <a href="https://www.linkedin.com/in/siddeshshirote2006/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>&nbsp;
 <a href="https://leetcode.com/u/Siddesh-bype"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=flat-square&logo=leetcode&logoColor=black" alt="LeetCode"/></a>&nbsp;
 <img src="https://img.shields.io/badge/Open_to_Internships-E2702F?style=flat-square" alt="Open to Internships"/>&nbsp;
@@ -33,9 +34,6 @@ I am a Computer Engineering undergraduate at **Vishwakarma Institute of Technolo
 
 My engineering work is centered on **AI/ML and Systems Engineering** — building end-to-end machine learning pipelines, deep learning models, and hardened AI infrastructure across predictive modeling, adversarial AI defense, low-level network systems, and spatial computer vision.
 
-- 🎓 **Academics:** B.Tech in Computer Engineering @ **VIT Pune** (2024–2028)
-- 🧠 **Domain Focus:** Machine Learning, Deep Learning, LLM Guardrails & Intelligent Systems
-- 📍 **Location:** Pune, Maharashtra, India
 - 🚀 **Current Focus:** Training and evaluating robust ML/LLM pipelines, model explainability (SHAP), and adversarial defenses
 - 🏆 **Hackathons:** 1st place at **TESSERACT'26** (HydroX) · 1st place at **IdeaStorm Arena 2026** (SolarSense AR) · Finalist at **Hackspiration'26**
 - 📄 **Research:** 6 papers and 1 patent application (listed below)
@@ -148,7 +146,6 @@ My engineering work is centered on **AI/ML and Systems Engineering** — buildin
   - **[SpendSmart](https://github.com/Siddesh-bype/SpendSmart)** — Offline expense tracker for Android with no accounts and no cloud `(Flutter · Dart)`.
   - **[teachcast](https://github.com/Siddesh-bype/teachcast)** — AI teacher that plans a lesson and delivers it as a narrated video `(Python)`.
   - **[Retail POS & Inventory Engine](https://github.com/group-k11/Mobile-app-development)** — Mobile inventory tracking with barcode scanning, expiry alerts, and offline sync `(Flutter · Dart · Firebase)`.
-  - **[Call-Shield](https://github.com/Siddesh-bype/call-shield)** — Collaborative fork: real-time AI voice authenticity and social-engineering defense tooling `(Python · Kotlin · Android)`.
   - **[Bias-Aware 360° Review Desk](https://github.com/Siddesh-bype/bias-aware-360-review-system)** — Collaborative fork: evidence-cited 360° review pipeline with bias checks `(Python · FastAPI · NLP)`.
 </details>
 
@@ -165,105 +162,30 @@ My engineering work is centered on **AI/ML and Systems Engineering** — buildin
   - A Crop Disease Detection and Remedy Suggestion System Using Image Processing — patent application No. 2025/10604
 </details>
 
-## 📌 &nbsp;Live Repository Pins
-
-<div align="center">
-
-<a href="https://github.com/Siddesh-bype/SolarSense_AR">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Siddesh-bype&repo=SolarSense_AR&hide_border=true&bg_color=0D1524&title_color=7FF0E0&icon_color=7FF0E0&text_color=F3E3C3" height="150" alt="SolarSense_AR pin" />
-</a>
-&nbsp;
-<a href="https://github.com/Siddesh-bype/ProbeIQ">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Siddesh-bype&repo=ProbeIQ&hide_border=true&bg_color=0D1524&title_color=7FF0E0&icon_color=7FF0E0&text_color=F3E3C3" height="150" alt="ProbeIQ pin" />
-</a>
-
-<br/>
-
-<a href="https://github.com/Siddesh-bype/LinguaSwitch">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Siddesh-bype&repo=LinguaSwitch&hide_border=true&bg_color=0D1524&title_color=7FF0E0&icon_color=7FF0E0&text_color=F3E3C3" height="150" alt="LinguaSwitch pin" />
-</a>
-&nbsp;
-<a href="https://github.com/Siddesh-bype/OOPs-Project-K11---Socket-based-Secure-Chat-App">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Siddesh-bype&repo=OOPs-Project-K11---Socket-based-Secure-Chat-App&hide_border=true&bg_color=0D1524&title_color=7FF0E0&icon_color=7FF0E0&text_color=F3E3C3" height="150" alt="Socket Chat pin" />
-</a>
-
-</div>
-
 ---
 
-## 🎯 &nbsp;Availability & Opportunity Filter
+## 🎯 &nbsp;Availability
 
-| Parameter | Current Status & Preferences |
+| | |
 |:---|:---|
-| **Academics** | B.Tech Computer Engineering (2024–2028) @ **VIT Pune** |
 | **Target Roles** | AI/ML Engineer Intern · Machine Learning Research Intern · Systems / Backend Intern · AI Security Intern |
 | **Availability** | Summer 2027 Internships · Off-Cycle &amp; Part-Time Research Collaborations |
-| **Location &amp; Timezone** | Pune, India (IST / UTC+5:30) · Open to Remote, Hybrid, or On-site |
-| **What I'm Looking For** | Teams shipping production machine learning systems, deep learning pipelines, adversarial AI robustness, low-level network systems, or resilient backends |
-| **What I'm NOT Looking For** | Unpaid marketing roles, generic form-builder tasks, or crypto speculation projects |
+| **Location** | Pune, India (IST / UTC+5:30) · Open to Remote, Hybrid, or On-site |
+| **Looking For** | Teams shipping production machine learning systems, deep learning pipelines, adversarial AI robustness, low-level network systems, or resilient backends |
+| **Not Looking For** | Unpaid marketing roles, generic form-builder tasks, or crypto speculation projects |
 
 ---
 
 ## 🛠️ &nbsp;Tech Stack
 
-### Programming Languages
-<p align="left">
-  <a href="https://www.python.org" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="38" height="38" alt="Python" title="Python"/></a>&nbsp;&nbsp;
-  <a href="https://isocpp.org" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cplusplus/cplusplus-original.svg" width="38" height="38" alt="C++" title="C++"/></a>&nbsp;&nbsp;
-  <a href="https://en.wikipedia.org/wiki/C_(programming_language)" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/c/c-original.svg" width="38" height="38" alt="C" title="C"/></a>&nbsp;&nbsp;
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" width="38" height="38" alt="JavaScript" title="JavaScript"/></a>&nbsp;&nbsp;
-  <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" width="38" height="38" alt="TypeScript" title="TypeScript"/></a>&nbsp;&nbsp;
-  <a href="https://dart.dev" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/dart/dart-original.svg" width="38" height="38" alt="Dart" title="Dart"/></a>&nbsp;&nbsp;
-  <a href="https://www.java.com" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" width="38" height="38" alt="Java" title="Java"/></a>&nbsp;&nbsp;
-  <a href="https://kotlinlang.org" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/kotlin/kotlin-original.svg" width="38" height="38" alt="Kotlin" title="Kotlin"/></a>
-</p>
-
-### AI, Machine Learning &amp; Deep Learning
-<p align="left">
-  <a href="https://pytorch.org" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pytorch/pytorch-original.svg" width="38" height="38" alt="PyTorch" title="PyTorch"/></a>&nbsp;&nbsp;
-  <a href="https://scikit-learn.org" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/scikitlearn/scikitlearn-original.svg" width="38" height="38" alt="Scikit-Learn" title="Scikit-Learn"/></a>&nbsp;&nbsp;
-  <a href="https://opencv.org" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/opencv/opencv-original.svg" width="38" height="38" alt="OpenCV" title="OpenCV"/></a>&nbsp;&nbsp;
-  <a href="https://pandas.pydata.org" target="_blank" rel="noreferrer"><img src="https://cdn.simpleicons.org/pandas/8FC7B5" width="38" height="38" alt="Pandas" title="Pandas"/></a>&nbsp;&nbsp;
-  <a href="https://numpy.org" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-original.svg" width="38" height="38" alt="NumPy" title="NumPy"/></a>
-</p>
-
-### Frameworks &amp; Web Development
-<p align="left">
-  <a href="https://fastapi.tiangolo.com" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/fastapi/fastapi-original.svg" width="38" height="38" alt="FastAPI" title="FastAPI"/></a>&nbsp;&nbsp;
-  <a href="https://flask.palletsprojects.com" target="_blank" rel="noreferrer"><img src="https://cdn.simpleicons.org/flask/8FC7B5" width="38" height="38" alt="Flask" title="Flask"/></a>&nbsp;&nbsp;
-  <a href="https://react.dev" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" width="38" height="38" alt="React" title="React"/></a>&nbsp;&nbsp;
-  <a href="https://nextjs.org" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nextjs/nextjs-original.svg" width="38" height="38" alt="Next.js" title="Next.js"/></a>&nbsp;&nbsp;
-  <a href="https://nodejs.org" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" width="38" height="38" alt="Node.js" title="Node.js"/></a>&nbsp;&nbsp;
-  <a href="https://tailwindcss.com" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg" width="38" height="38" alt="Tailwind CSS" title="Tailwind CSS"/></a>&nbsp;&nbsp;
-  <a href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" width="38" height="38" alt="HTML5" title="HTML5"/></a>&nbsp;&nbsp;
-  <a href="https://developer.mozilla.org/en-US/docs/Web/CSS" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" width="38" height="38" alt="CSS3" title="CSS3"/></a>
-</p>
-
-### Mobile, Cloud &amp; Systems
-<p align="left">
-  <a href="https://flutter.dev" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/flutter/flutter-original.svg" width="38" height="38" alt="Flutter" title="Flutter"/></a>&nbsp;&nbsp;
-  <a href="https://firebase.google.com" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/firebase/firebase-original.svg" width="38" height="38" alt="Firebase" title="Firebase"/></a>&nbsp;&nbsp;
-  <a href="https://www.docker.com" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" width="38" height="38" alt="Docker" title="Docker"/></a>&nbsp;&nbsp;
-  <a href="https://www.kernel.org" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" width="38" height="38" alt="Linux" title="Linux"/></a>&nbsp;&nbsp;
-  <a href="https://git-scm.com" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" width="38" height="38" alt="Git" title="Git"/></a>&nbsp;&nbsp;
-  <a href="https://github.com/features/actions" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/githubactions/githubactions-original.svg" width="38" height="38" alt="GitHub Actions" title="GitHub Actions"/></a>
-</p>
-
-### Databases & Storage
-<p align="left">
-  <a href="https://supabase.com" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/supabase/supabase-original.svg" width="38" height="38" alt="Supabase" title="Supabase"/></a>&nbsp;&nbsp;
-  <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" width="38" height="38" alt="PostgreSQL" title="PostgreSQL"/></a>&nbsp;&nbsp;
-  <a href="https://www.mysql.com" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" width="38" height="38" alt="MySQL" title="MySQL"/></a>&nbsp;&nbsp;
-  <a href="https://www.mongodb.com" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mongodb/mongodb-original.svg" width="38" height="38" alt="MongoDB" title="MongoDB"/></a>&nbsp;&nbsp;
-  <a href="https://www.sqlite.org" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/sqlite/sqlite-original.svg" width="38" height="38" alt="SQLite" title="SQLite"/></a>
-</p>
-
-### Tools & Workflow
-<p align="left">
-  <a href="https://code.visualstudio.com" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" width="38" height="38" alt="VS Code" title="VS Code"/></a>&nbsp;&nbsp;
-  <a href="https://www.postman.com" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postman/postman-original.svg" width="38" height="38" alt="Postman" title="Postman"/></a>&nbsp;&nbsp;
-  <a href="https://developer.android.com/studio" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/androidstudio/androidstudio-original.svg" width="38" height="38" alt="Android Studio" title="Android Studio"/></a>
-</p>
+| | |
+|:---|:---|
+| **Languages** | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="32" height="32" alt="Python" title="Python"/>&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cplusplus/cplusplus-original.svg" width="32" height="32" alt="C++" title="C++"/>&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/c/c-original.svg" width="32" height="32" alt="C" title="C"/>&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" width="32" height="32" alt="JavaScript" title="JavaScript"/>&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" width="32" height="32" alt="TypeScript" title="TypeScript"/>&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/dart/dart-original.svg" width="32" height="32" alt="Dart" title="Dart"/>&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" width="32" height="32" alt="Java" title="Java"/>&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/kotlin/kotlin-original.svg" width="32" height="32" alt="Kotlin" title="Kotlin"/> |
+| **AI &amp; ML** | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pytorch/pytorch-original.svg" width="32" height="32" alt="PyTorch" title="PyTorch"/>&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/scikitlearn/scikitlearn-original.svg" width="32" height="32" alt="Scikit-Learn" title="Scikit-Learn"/>&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/opencv/opencv-original.svg" width="32" height="32" alt="OpenCV" title="OpenCV"/>&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/pandas/8FC7B5" width="32" height="32" alt="Pandas" title="Pandas"/>&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-original.svg" width="32" height="32" alt="NumPy" title="NumPy"/> |
+| **Web** | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/fastapi/fastapi-original.svg" width="32" height="32" alt="FastAPI" title="FastAPI"/>&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/flask/8FC7B5" width="32" height="32" alt="Flask" title="Flask"/>&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" width="32" height="32" alt="React" title="React"/>&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nextjs/nextjs-original.svg" width="32" height="32" alt="Next.js" title="Next.js"/>&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" width="32" height="32" alt="Node.js" title="Node.js"/>&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg" width="32" height="32" alt="Tailwind CSS" title="Tailwind CSS"/>&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" width="32" height="32" alt="HTML5" title="HTML5"/>&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" width="32" height="32" alt="CSS3" title="CSS3"/> |
+| **Mobile, Cloud &amp; Systems** | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/flutter/flutter-original.svg" width="32" height="32" alt="Flutter" title="Flutter"/>&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/firebase/firebase-original.svg" width="32" height="32" alt="Firebase" title="Firebase"/>&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" width="32" height="32" alt="Docker" title="Docker"/>&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" width="32" height="32" alt="Linux" title="Linux"/>&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" width="32" height="32" alt="Git" title="Git"/>&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/githubactions/githubactions-original.svg" width="32" height="32" alt="GitHub Actions" title="GitHub Actions"/> |
+| **Databases** | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/supabase/supabase-original.svg" width="32" height="32" alt="Supabase" title="Supabase"/>&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" width="32" height="32" alt="PostgreSQL" title="PostgreSQL"/>&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" width="32" height="32" alt="MySQL" title="MySQL"/>&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mongodb/mongodb-original.svg" width="32" height="32" alt="MongoDB" title="MongoDB"/>&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/sqlite/sqlite-original.svg" width="32" height="32" alt="SQLite" title="SQLite"/> |
+| **Tools** | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" width="32" height="32" alt="VS Code" title="VS Code"/>&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postman/postman-original.svg" width="32" height="32" alt="Postman" title="Postman"/>&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/androidstudio/androidstudio-original.svg" width="32" height="32" alt="Android Studio" title="Android Studio"/> |
 
 ---
 
@@ -284,25 +206,8 @@ My engineering work is centered on **AI/ML and Systems Engineering** — buildin
 
 </div>
 
----
-
-## 🐍 &nbsp;Contribution Graph
-
 <div align="center">
   <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/Siddesh-bype/Siddesh-bype/output/github-snake-dark.svg" width="100%"/>
-</div>
-
----
-
-## 📫 &nbsp;Connect With Me
-
-<div align="center">
-
-<a href="mailto:siddeshshirote30052006@gmail.com"><img src="https://img.shields.io/badge/Email-siddeshshirote30052006%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white"/></a>&nbsp;
-<a href="https://www.linkedin.com/in/siddeshshirote2006/"><img src="https://img.shields.io/badge/LinkedIn-siddeshshirote2006-0A66C2?style=flat-square&logo=linkedin&logoColor=white"/></a>&nbsp;
-<a href="https://github.com/Siddesh-bype"><img src="https://img.shields.io/badge/GitHub-Siddesh--bype-21262D?style=flat-square&logo=github&logoColor=white"/></a>&nbsp;
-<a href="https://leetcode.com/u/Siddesh-bype"><img src="https://img.shields.io/badge/LeetCode-Siddesh--bype-FFA116?style=flat-square&logo=leetcode&logoColor=black"/></a>
-
 </div>
 
 <p align="center">
